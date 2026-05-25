@@ -1,0 +1,1 @@
+"""AICOOK source package."""
